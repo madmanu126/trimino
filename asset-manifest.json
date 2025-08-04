@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/trimino/static/css/main.3da98154.css",
+    "main.js": "/trimino/static/js/main.6000bd6f.js",
+    "index.html": "/trimino/index.html",
+    "main.3da98154.css.map": "/trimino/static/css/main.3da98154.css.map",
+    "main.6000bd6f.js.map": "/trimino/static/js/main.6000bd6f.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3da98154.css",
+    "static/js/main.6000bd6f.js"
+  ]
+}
