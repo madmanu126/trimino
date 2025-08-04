@@ -1,0 +1,10 @@
+	#selector{float: right; border: 1px solid green}
+
+#selector button{margin:4px; background: #aae; color: white}
+
+    .trim>g{stroke:beige; fill:pink}
+			#board>line{stroke:#99d}
+			svg{float:left}
+			polygon{stroke-width:0.1}
+			svg.selected>g{stroke:blue}
+			#manip>svg{background-color: beige}
